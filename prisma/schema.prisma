@@ -1,0 +1,83 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AccountStatus {
+  ACTIVE
+  FROZEN
+  CLOSED
+}
+
+model Account {
+  id            String        @id @default(uuid())
+  userId        String
+  currency      Currency
+  balance       BigInt        @default(0)
+  status        AccountStatus @default(ACTIVE)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  ledgerEntries LedgerEntry[]
+}
+
+enum TransactionType {
+  DEPOSIT
+  WITHDRAWAL
+  TRANSFER
+}
+
+enum TransactionStatus {
+  PENDING
+  COMPLETED
+  FAILED
+}
+
+enum Currency {
+  UAH
+  USD
+  EUR
+}
+
+model Transaction {
+  id            String            @id @default(uuid())
+  type          TransactionType
+  status        TransactionStatus @default(PENDING)
+  amount        BigInt
+  currency      Currency
+  metadata      Json?
+  createdAt     DateTime          @default(now())
+  ledgerEntries LedgerEntry[]
+}
+
+model LedgerEntry {
+  id            String      @id @default(uuid())
+  transactionId String
+  accountId     String
+  amount        BigInt
+  createdAt     DateTime    @default(now())
+  transaction   Transaction @relation(fields: [transactionId], references: [id])
+  account       Account     @relation(fields: [accountId], references: [id])
+
+  @@index([transactionId])
+  @@index([accountId])
+}
+
+enum IdempotencyStatus {
+  IN_PROGRESS
+  COMPLETED
+  FAILED
+}
+
+model IdempotencyKey {
+  id              String            @id @default(uuid())
+  key             String            @unique
+  requestHash     String
+  responsePayload Json?
+  status          IdempotencyStatus @default(IN_PROGRESS)
+  expiresAt       DateTime
+  createdAt       DateTime          @default(now())
+}

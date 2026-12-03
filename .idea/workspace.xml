@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fd52f188-d6b1-40f4-b64b-44d7b8168469" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/payment-system.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AGENTS.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/globals.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/eslint.config.mjs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/file.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/globe.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/next.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/vercel.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/window.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tsconfig.json" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Maksimk9245&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Maksimk9245/payment-system.git&quot;,
+    &quot;accountId&quot;: &quot;3169d2a6-b262-4450-a03a-c334ce61376b&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.9420323406614788" />
+      <entry key="MS500" value="4.631657764366185" />
+      <entry key="S2" value="8.095475247850732" />
+      <entry key="S5" value="9.979968992765206" />
+      <entry key="S10" value="10.885031523074124" />
+      <entry key="S30" value="12.18825728474992" />
+      <entry key="S60" value="16.410641319531848" />
+      <entry key="M2" value="29.286259839699444" />
+      <entry key="M5" value="62.385046727274414" />
+      <entry key="M10" value="97.4514197947161" />
+      <entry key="M15" value="119.14032904349249" />
+      <entry key="M30" value="151.79333781082852" />
+      <entry key="H1" value="177.19225273582092" />
+      <entry key="H2" value="216.76491093869006" />
+      <entry key="H4" value="292.48942301468895" />
+      <entry key="D1" value="473.2730505762188" />
+      <entry key="W1" value="527.0772047159809" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.3099652487028017E-90" />
+      <entry key="S2" value="3.3831008453053977E-23" />
+      <entry key="S5" value="1.0273678653459528E-9" />
+      <entry key="S10" value="3.20525796987692E-5" />
+      <entry key="S30" value="0.031765400088998676" />
+      <entry key="S60" value="0.17823240259341228" />
+      <entry key="M2" value="0.4255622900062695" />
+      <entry key="M5" value="1.0107825602640894" />
+      <entry key="M10" value="2.477591960991052" />
+      <entry key="M15" value="3.8427882015485326" />
+      <entry key="M30" value="6.346714013780312" />
+      <entry key="H1" value="8.746620522741976" />
+      <entry key="H2" value="13.605875345660168" />
+      <entry key="H4" value="22.637041037126618" />
+      <entry key="D1" value="42.38605997175757" />
+      <entry key="W1" value="47.97883078612033" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.8765491406119523" />
+      <entry key="MS500" value="4.566474754197594" />
+      <entry key="S2" value="8.030376160088963" />
+      <entry key="S5" value="9.943432941094994" />
+      <entry key="S10" value="10.864497674522731" />
+      <entry key="S30" value="12.211788639012362" />
+      <entry key="S60" value="16.582664505313314" />
+      <entry key="M2" value="29.70662079727622" />
+      <entry key="M5" value="63.39063820141918" />
+      <entry key="M10" value="99.92129485945175" />
+      <entry key="M15" value="122.97433002634091" />
+      <entry key="M30" value="158.13196853401604" />
+      <entry key="H1" value="185.93310429201784" />
+      <entry key="H2" value="230.36666643713383" />
+      <entry key="H4" value="315.12338686868196" />
+      <entry key="D1" value="515.6582300201773" />
+      <entry key="W1" value="575.0558947277224" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MrzXoVEmboWuZuwY18TyPDRSB5" />
+  <component name="ProjectViewState">
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="openDirectoriesWithSingleClick" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
+    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\Admin\\WebstormProjects\\payment-system\\node_modules\\typescript\\lib&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RunManager" selected="npm.Next.js: server-side">
+    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
+      <method v="2" />
+    </configuration>
+    <configuration name="Next.js: server-side" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fd52f188-d6b1-40f4-b64b-44d7b8168469" name="Changes" comment="" />
+      <created>1796123516913</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796123516913</updated>
+      <workItem from="1796123518077" duration="8894000" />
+      <workItem from="1796298456928" duration="2356000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
