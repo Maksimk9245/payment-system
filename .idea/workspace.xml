@@ -4,28 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fd52f188-d6b1-40f4-b64b-44d7b8168469" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/payment-system.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/AGENTS.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/favicon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/globals.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/eslint.config.mjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/file.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/globe.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/next.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/vercel.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/window.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tsconfig.json" beforeDir="false" />
+    <list default="true" id="fd52f188-d6b1-40f4-b64b-44d7b8168469" name="Changes" comment="chore: init NestJS project, docker-compose and Prisma schema">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,98 +31,114 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.9420323406614788" />
-      <entry key="MS500" value="4.631657764366185" />
-      <entry key="S2" value="8.095475247850732" />
-      <entry key="S5" value="9.979968992765206" />
-      <entry key="S10" value="10.885031523074124" />
-      <entry key="S30" value="12.18825728474992" />
-      <entry key="S60" value="16.410641319531848" />
-      <entry key="M2" value="29.286259839699444" />
-      <entry key="M5" value="62.385046727274414" />
-      <entry key="M10" value="97.4514197947161" />
-      <entry key="M15" value="119.14032904349249" />
-      <entry key="M30" value="151.79333781082852" />
-      <entry key="H1" value="177.19225273582092" />
-      <entry key="H2" value="216.76491093869006" />
-      <entry key="H4" value="292.48942301468895" />
-      <entry key="D1" value="473.2730505762188" />
-      <entry key="W1" value="527.0772047159809" />
+      <entry key="MS100" value="4.1952739254370226E-8" />
+      <entry key="MS500" value="0.10057354448291556" />
+      <entry key="S2" value="2.649022719357152" />
+      <entry key="S5" value="5.451661512239211" />
+      <entry key="S10" value="6.989212123094236" />
+      <entry key="S30" value="8.268340603251026" />
+      <entry key="S60" value="8.640565889258118" />
+      <entry key="M2" value="9.347908098977047" />
+      <entry key="M5" value="15.143852061943653" />
+      <entry key="M10" value="33.75997894300088" />
+      <entry key="M15" value="56.90279778278989" />
+      <entry key="M30" value="113.6974086920871" />
+      <entry key="H1" value="172.8845949835518" />
+      <entry key="H2" value="236.57643125982634" />
+      <entry key="H4" value="326.44404673248687" />
+      <entry key="D1" value="529.1998350440799" />
+      <entry key="W1" value="589.7932928899821" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.3099652487028017E-90" />
-      <entry key="S2" value="3.3831008453053977E-23" />
-      <entry key="S5" value="1.0273678653459528E-9" />
-      <entry key="S10" value="3.20525796987692E-5" />
-      <entry key="S30" value="0.031765400088998676" />
-      <entry key="S60" value="0.17823240259341228" />
-      <entry key="M2" value="0.4255622900062695" />
-      <entry key="M5" value="1.0107825602640894" />
-      <entry key="M10" value="2.477591960991052" />
-      <entry key="M15" value="3.8427882015485326" />
-      <entry key="M30" value="6.346714013780312" />
-      <entry key="H1" value="8.746620522741976" />
-      <entry key="H2" value="13.605875345660168" />
-      <entry key="H4" value="22.637041037126618" />
-      <entry key="D1" value="42.38605997175757" />
-      <entry key="W1" value="47.97883078612033" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000001801202776" />
+      <entry key="S60" value="1.0005978306884111" />
+      <entry key="M2" value="1.0347547171815012" />
+      <entry key="M5" value="1.4553912502865878" />
+      <entry key="M10" value="2.4548544541839474" />
+      <entry key="M15" value="3.5799987600430305" />
+      <entry key="M30" value="6.555767242616437" />
+      <entry key="H1" value="10.178075767272835" />
+      <entry key="H2" value="15.815122020612163" />
+      <entry key="H4" value="25.351680599364897" />
+      <entry key="D1" value="46.676874002646066" />
+      <entry key="W1" value="52.86406907231881" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.8765491406119523" />
-      <entry key="MS500" value="4.566474754197594" />
-      <entry key="S2" value="8.030376160088963" />
-      <entry key="S5" value="9.943432941094994" />
-      <entry key="S10" value="10.864497674522731" />
-      <entry key="S30" value="12.211788639012362" />
-      <entry key="S60" value="16.582664505313314" />
-      <entry key="M2" value="29.70662079727622" />
-      <entry key="M5" value="63.39063820141918" />
-      <entry key="M10" value="99.92129485945175" />
-      <entry key="M15" value="122.97433002634091" />
-      <entry key="M30" value="158.13196853401604" />
-      <entry key="H1" value="185.93310429201784" />
-      <entry key="H2" value="230.36666643713383" />
-      <entry key="H4" value="315.12338686868196" />
-      <entry key="D1" value="515.6582300201773" />
-      <entry key="W1" value="575.0558947277224" />
+      <entry key="MS100" value="2.494705205320087E-6" />
+      <entry key="MS500" value="0.16757317066877542" />
+      <entry key="S2" value="3.139508083293782" />
+      <entry key="S5" value="6.200178432513783" />
+      <entry key="S10" value="7.85361175605042" />
+      <entry key="S30" value="9.220728943418154" />
+      <entry key="S60" value="9.616863701351551" />
+      <entry key="M2" value="10.367473633811898" />
+      <entry key="M5" value="16.58148491386463" />
+      <entry key="M10" value="36.19333207086912" />
+      <entry key="M15" value="60.46066922892218" />
+      <entry key="M30" value="120.23376641398941" />
+      <entry key="H1" value="183.04879819062697" />
+      <entry key="H2" value="252.38252280046578" />
+      <entry key="H4" value="351.7899323314436" />
+      <entry key="D1" value="575.8753151374099" />
+      <entry key="W1" value="642.657145475206" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0,
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3MrzXoVEmboWuZuwY18TyPDRSB5" />
+  <component name="ProjectViewFrontendState">
+    <option name="autoscrollToSource" value="true" />
+    <option name="openDirectoriesWithSingleClick" value="true" />
+  </component>
   <component name="ProjectViewState">
     <option name="autoscrollToSource" value="true" />
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="openDirectoriesWithSingleClick" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
-    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\Admin\\WebstormProjects\\payment-system\\node_modules\\typescript\\lib&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "js.debugger.nextJs.config.created.client": "true",
+    "js.debugger.nextJs.config.created.server": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "node",
+    "nodejs_package_manager_path": "npm",
+    "prettierjs.PrettierConfiguration.Package": "C:\\Users\\Admin\\WebstormProjects\\payment-system\\node_modules\\prettier",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "ts.external.directory.path": "C:\\Users\\Admin\\WebstormProjects\\payment-system\\node_modules\\typescript\\lib"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;DatabaseDriversLRU&quot;: [
-      &quot;postgresql&quot;
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
     ]
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Admin\WebstormProjects\payment-system\src\prisma" />
+      <recent name="C:\Users\Admin\WebstormProjects\payment-system\src" />
+    </key>
+  </component>
   <component name="RunManager" selected="npm.Next.js: server-side">
     <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
       <method v="2" />
@@ -159,7 +157,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-WS-263.8311.213" />
       </set>
     </attachedChunks>
   </component>
@@ -171,11 +169,26 @@
       <option name="presentableId" value="Default" />
       <updated>1796123516913</updated>
       <workItem from="1796123518077" duration="8894000" />
-      <workItem from="1796298456928" duration="2356000" />
+      <workItem from="1796298456928" duration="4185000" />
+      <workItem from="1796798803243" duration="67000" />
+      <workItem from="1797092949232" duration="2971000" />
     </task>
+    <task id="LOCAL-00001" summary="chore: init NestJS project, docker-compose and Prisma schema">
+      <option name="closed" value="true" />
+      <created>1796301068150</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796301068150</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="chore: init NestJS project, docker-compose and Prisma schema" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: init NestJS project, docker-compose and Prisma schema" />
   </component>
 </project>
