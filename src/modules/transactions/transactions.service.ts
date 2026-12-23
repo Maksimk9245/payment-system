@@ -10,26 +10,42 @@ import { TransferDto } from './dto/transfer.dto';
 export class TransactionsService {
   constructor(private readonly prisma: PrismaService) {}
 
-  async deposit(dto: DepositDto, idempotencyKey: string) {
+  private async checkIdempotencyKey(
+    idempotencyKey: string,
+    payload: unknown,
+  ) {
     if (!idempotencyKey) {
-      throw new BadRequestException('Idempotency-Key header is required');
-    }
-
+    throw new BadRequestException('Idempotency-Key header is required');
+  }
     const requestHash = createHash('sha256')
-      .update(JSON.stringify(dto))
+      .update(JSON.stringify(payload))
       .digest('hex');
 
     const existingKey = await this.prisma.idempotencyKey.findUnique({
+
       where: { key: idempotencyKey },
     });
-
     if (existingKey) {
       if (existingKey.requestHash !== requestHash) {
         throw new ConflictException(
           'Idempotency-Key was already used with different request payload',
         );
       }
-      return existingKey.responsePayload;
+      return { requestHash, cachedResponse: existingKey.responsePayload };
+    }
+
+    return { requestHash, cachedResponse: null };
+  }
+
+
+  async deposit(dto: DepositDto, idempotencyKey: string) {
+    const { requestHash, cachedResponse } = await this.checkIdempotencyKey(
+      idempotencyKey,
+      dto,
+    );
+
+    if (cachedResponse) {
+      return cachedResponse;
     }
 
     const amount = BigInt(dto.amount);
@@ -97,25 +113,13 @@ export class TransactionsService {
     });
   }
   async withdraw(dto: WithdrawDto, idempotencyKey: string) {
-    if (!idempotencyKey) {
-      throw new BadRequestException('Idempotency-Key header is required');
-    }
+    const { requestHash, cachedResponse } = await this.checkIdempotencyKey(
+      idempotencyKey,
+      dto,
+    );
 
-    const requestHash = createHash('sha256')
-      .update(JSON.stringify(dto))
-      .digest('hex');
-
-    const existingKey = await this.prisma.idempotencyKey.findUnique({
-      where: { key: idempotencyKey },
-    });
-
-    if (existingKey) {
-      if (existingKey.requestHash !== requestHash) {
-        throw new ConflictException(
-          'Idempotency-Key was already used with different request payload',
-        );
-      }
-      return existingKey.responsePayload;
+    if (cachedResponse) {
+      return cachedResponse;
     }
 
     const amount = BigInt(dto.amount);
@@ -194,29 +198,16 @@ export class TransactionsService {
     });
   }
 async transfer(dto: TransferDto, idempotencyKey: string) {
-  if (!idempotencyKey) {
-    throw new BadRequestException('Idempotency-Key header is required');
-  }
-
   if (dto.fromAccountId === dto.toAccountId) {
     throw new BadRequestException('Cannot transfer to the same account');
   }
+  const { requestHash, cachedResponse } = await this.checkIdempotencyKey(
+    idempotencyKey,
+    dto,
+  );
 
-  const requestHash = createHash('sha256')
-    .update(JSON.stringify(dto))
-    .digest('hex');
-
-  const existingKey = await this.prisma.idempotencyKey.findUnique({
-    where: { key: idempotencyKey },
-  });
-
-  if (existingKey) {
-    if (existingKey.requestHash !== requestHash) {
-      throw new ConflictException(
-        'Idempotency-Key was already used with different request payload',
-      );
-    }
-    return existingKey.responsePayload;
+  if (cachedResponse) {
+    return cachedResponse;
   }
 
   const amount = BigInt(dto.amount);
