@@ -213,26 +213,25 @@ async transfer(dto: TransferDto, idempotencyKey: string) {
   const amount = BigInt(dto.amount);
 
   return this.prisma.$transaction(async (tx) => {
-    const fromAccount = await tx.account.findUnique({
-      where: { id: dto.fromAccountId },
-    });
-    if (!fromAccount) {
-      throw new NotFoundException('Source account not found');
+
+    const [firstId, secondId] = [dto.fromAccountId, dto.toAccountId].sort();
+    const firstAccount = await tx.account.findUnique({
+      where: { id: firstId },
+    })
+    const secondAccount = await tx.account.findUnique({
+      where: { id: secondId },
+    })
+    if (!firstAccount || !secondAccount) {
+      throw new NotFoundException('Account not found');
     }
+    const fromAccount = firstAccount.id === dto.fromAccountId ? firstAccount : secondAccount
+    const toAccount = firstAccount.id === dto.toAccountId ? firstAccount : secondAccount
     if (fromAccount.status !== AccountStatus.ACTIVE) {
       throw new BadRequestException('Source account is not active');
-    }
-
-    const toAccount = await tx.account.findUnique({
-      where: { id: dto.toAccountId },
-    });
-    if (!toAccount) {
-      throw new NotFoundException('Destination account not found');
     }
     if (toAccount.status !== AccountStatus.ACTIVE) {
       throw new BadRequestException('Destination account is not active');
     }
-
     if (fromAccount.currency !== toAccount.currency) {
       throw new BadRequestException('Currency mismatch');
     }
