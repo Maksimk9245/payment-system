@@ -1,21 +1,36 @@
-# Payment System
+# Payment System API
 
-Backend-сервис для обработки платежей и ведения банковского леджера (двойная запись). Проект сфокусирован на консистентности данных, защите от гонок (race conditions) и идемпотентности транзакций.
+A backend payment processing and double-entry ledger service built with NestJS, TypeScript, PostgreSQL, and Prisma ORM.
 
-## Стек технологий
-* **Backend:** Node.js, NestJS, TypeScript
-* **БД и ORM:** PostgreSQL, Prisma ORM
-* **Инфраструктура:** Docker, Docker Compose
-* **Тестирование и документация:** Jest, Swagger (OpenAPI)
+## Features
 
-## Архитектурные принципы
-1. **Double-Entry Bookkeeping (Двойная запись):** Баланс не хранится как простое изменяемое число без истории. Любое движение средств — это пара записей (дебет и кредит), сумма которых всегда равна нулю.
-2. **ACID и изоляция:** Критические операции выполняются в строгих транзакциях с пессимистичными блокировками (`SELECT ... FOR UPDATE`), чтобы исключить двойное списание при параллельных запросах.
-3. **Идемпотентность:** Каждый запрос на перевод или пополнение требует `Idempotency-Key` в заголовках. Повторный запрос с тем же ключом возвращает закэшированный результат без повторного списания.
-4. **Защита вебхуков:** Входящие уведомления от внешних провайдеров валидируются через HMAC-подпись.
+- **Accounts Management:** Create accounts in specific currencies and check current balances.
+- **Financial Operations:** Support for `DEPOSIT`, `WITHDRAWAL`, and `TRANSFER` transactions.
+- **Double-Entry Ledger:** Every transaction creates immutable `LedgerEntry` records (`+` / `-`) to ensure an auditable balance history.
+- **ACID Transactions & Atomicity:** All balance updates and ledger writes run inside Prisma `$transaction` blocks with conditional balance checks (`gte`) to prevent overdrafts.
+- **Strict Idempotency:** All mutation requests require an `Idempotency-Key` header. Request payloads are hashed with SHA-256: duplicate requests return the cached response, while reusing a key with a different payload returns `409 Conflict`.
+- **Precision Safety:** Monetary amounts are stored and calculated using `BigInt` to avoid floating-point rounding errors.
+- **Paginated Ledger:** Retrieve account transaction history with `page` and `limit` query parameters.
 
-## Локальный запуск
+## Tech Stack
 
-### 1. Поднятие инфраструктуры
-```bash
-docker-compose up -d
+| Category | Technologies |
+| :--- | :--- |
+| Runtime & Framework | Node.js, NestJS, TypeScript |
+| Database & ORM | PostgreSQL, Prisma ORM |
+| Validation | `class-validator`, `class-transformer` |
+| Infrastructure | Docker, Docker Compose |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js v18+
+- Docker & Docker Compose
+
+### Installation & Setup
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Maksimk9245/payment-system.git](https://github.com/Maksimk9245/payment-system.git)
+   cd payment-system
