@@ -105,4 +105,4 @@ src/
 - [x] Strict idempotency (`Idempotency-Key` + SHA-256)
 - [x] Paginated account ledger endpoint
 - [x] Deadlock prevention in `transfer` via deterministic account ID sorting
-- [ ] Unit and integration tests (Jest)
+- [X] Unit and integration tests (Jest)
